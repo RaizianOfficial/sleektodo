@@ -1,0 +1,21 @@
+{
+  "short_name": "SleekToDo",
+  "name": "Sleek Premium Personal TO-DO",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "background_color": "#0F0E0E",
+  "theme_color": "#FE2E4B",
+  "display": "standalone",
+  "orientation": "portrait"
+}
